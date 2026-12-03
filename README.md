@@ -12,9 +12,10 @@ Portion was built from the public findings of reverse-engineering
 `notion.com` with REA (morluto/rea). All code here is original. No Notion
 source code, assets, or fonts are copied.
 
-> **New:** [Portion for Open Source](/for-open-source) — if you contribute
-> to open source, you can apply for **6 months of Portion Pro free**.
-> See the [Portion for Open Source](#portion-for-open-source) section below.
+> **New:** [Portion for Open Source](/for-open-source) — Portion is open
+> source and **free for everyone, for lifetime**. If you contribute to
+> open source, join us there. See the [Portion for Open
+> Source](#portion-for-open-source) section below.
 
 ## Features
 
@@ -179,12 +180,13 @@ curl -X POST http://localhost:3000/api/applications \
 
 ## Portion for Open Source
 
-The public landing page at `/for-open-source` offers **6 months of Portion
-Pro free** to open-source contributors. Its copy is original Portion copy,
-modeled on the *structure* (hero offer, five eligibility categories,
-"apply anyway" note, how-it-works, apply form) of Claude's open-source
-program page — no Claude text is copied, and it claims no Claude/Anthropic
-benefit.
+The public landing page at `/for-open-source` is for open-source
+contributors. Portion is open source and free for everyone, for lifetime —
+there is no time limit and nothing to pay for, ever. Its copy is
+original Portion copy, modeled on the *structure* (hero offer, five
+eligibility categories, "apply anyway" note, how-it-works, apply form) of
+Claude's open-source program page — no Claude text is copied, and it claims
+no Claude/Anthropic benefit.
 
 Who should apply (see the page for the full wording and thresholds):
 

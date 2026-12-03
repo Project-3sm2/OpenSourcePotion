@@ -39,8 +39,8 @@ export default function ApplicationForm() {
         <h3>Thanks — your application is in.</h3>
         <p>
           We will review it and email you at <strong>{email}</strong> within a few
-          days. If your work qualifies, your 6 months of free Portion Pro will
-          start from the day we approve you.
+          days. If your work qualifies, you will have Portion free for
+          lifetime — no time limit and no payment, ever.
         </p>
       </div>
     );
@@ -75,7 +75,7 @@ export default function ApplicationForm() {
       </label>
       {status.kind === 'error' && <p className="oss-error" role="alert">{status.message}</p>}
       <button type="submit" className="oss-cta" disabled={status.kind === 'sending'}>
-        {status.kind === 'sending' ? 'Sending…' : 'Apply for free Portion Pro'}
+        {status.kind === 'sending' ? 'Sending…' : 'Apply now'}
       </button>
       <p className="oss-fineprint">We only use these details to review your application. No spam, no sharing.</p>
     </form>

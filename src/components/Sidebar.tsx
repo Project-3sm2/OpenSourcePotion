@@ -89,7 +89,7 @@ export default function Sidebar({
           <span>Saved through the Portion API.</span>
         )}
         <a className="sidebar-oss-link" href="/for-open-source">
-          Portion for Open Source — 6 months of free Pro for contributors
+          Portion for Open Source — free for everyone, for lifetime
         </a>
       </div>
     </aside>

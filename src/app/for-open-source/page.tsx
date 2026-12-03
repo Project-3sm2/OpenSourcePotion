@@ -2,9 +2,9 @@ import type { Metadata } from 'next';
 import ApplicationForm from '@/components/ApplicationForm';
 
 export const metadata: Metadata = {
-  title: 'Portion for Open Source — 6 months of free Portion Pro',
+  title: 'Portion for Open Source — free for everyone, for lifetime',
   description:
-    'Portion Pro is free for 6 months for open-source contributors. If you maintain, build, or keep important open-source projects going, apply here.',
+    'Portion is open source and free for everyone, for lifetime. If you maintain, build, or keep important open-source projects going, join us here.',
 };
 
 const CATEGORIES = [
@@ -40,8 +40,8 @@ const STEPS = [
     body: 'A real person checks your contribution — not just a number. We will email you within a few days to let you know the outcome.',
   },
   {
-    title: '3. Use Portion Pro, free',
-    body: 'If you qualify, you get 6 months of Portion Pro at no cost, starting on the day we approve you. We will email you before the free period ends, so you can choose to move to a paid plan or go back to the free plan — nothing renews without you saying so.',
+    title: '3. Use Portion, free for lifetime',
+    body: 'If you qualify, you get Portion free for lifetime, starting on the day we approve you. There is no time limit and nothing to pay for, ever — Portion is open source and free for everyone, for lifetime.',
   },
 ];
 
@@ -54,11 +54,11 @@ export default function ForOpenSource() {
         <p className="oss-lede">
           Portion is built on open tools and open ideas, and we want to give
           something back to the people who do that work. If you contribute to
-          open source, you can get <strong>6 months of Portion Pro free</strong> —
+          open source, you can use <strong>Portion free for lifetime</strong> —
           the full notes and pages app, with no card required to apply.
         </p>
         <a className="oss-cta" href="#apply">Apply now</a>
-        <p className="oss-note">Free for 6 months · No payment details to apply</p>
+        <p className="oss-note">Free for everyone, for lifetime · No payment details to apply</p>
       </section>
 
       <section className="oss-section">
@@ -101,7 +101,7 @@ export default function ForOpenSource() {
       </section>
 
       <section className="oss-section" id="apply">
-        <h2>Apply for free Portion Pro</h2>
+        <h2>Join Portion for Open Source</h2>
         <p>
           Tell us who you are and where your work lives. We will only use
           these details to review your application.
